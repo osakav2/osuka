@@ -4,6 +4,26 @@
 
 Osuka helps rhythm-game players understand what to practise next, not just how much PP they earned. It combines locally saved score records, replay headers, and exact matching beatmaps to build an individual practice profile for osu!standard and osu!mania.
 
+## Screenshots
+
+Actual Osuka 0.4.0 beta desktop screens with **fictional demonstration data**. The projections are illustrative, not verified player results.
+
+### Star-goal calculator
+
+![Star-goal calculator with conditional estimates](docs/screenshots/progress-preview.webp)
+
+### Progress checkpoints: 30–500 plays
+
+![Observed and projected progression checkpoints](docs/screenshots/goal.webp)
+
+### Personal training overview
+
+![Personal training range and observed performance](docs/screenshots/overview-preview.webp)
+
+### Discover practice searches
+
+![Personalized foundation, targeted and stretch searches on the official beatmap website](docs/screenshots/discover-preview.webp)
+
 ## Features
 - Read-only local score and replay history, including saved offline attempts.
 - Exact beatmap-version matching by MD5, cached difficulty ratings and recorded hit-judgment accuracy.
