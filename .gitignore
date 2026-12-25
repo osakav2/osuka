@@ -1,0 +1,16 @@
+node_modules/
+dist/
+*.zip
+*.log
+*.enc
+*.tmp
+.env
+.env.*
+!/.env.example
+src/covers/
+*.osu
+*.osr
+*.osz
+osu!.db
+scores.db
+.user-data/

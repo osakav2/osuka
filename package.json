@@ -1,0 +1,21 @@
+{
+  "name": "osuka",
+  "productName": "Osuka",
+  "version": "0.4.0",
+  "description": "Local-first osu!standard and osu!mania training coach, public beta.",
+  "main": "main.mjs",
+  "type": "module",
+  "private": true,
+  "releaseRepository": "osakav2/osuka",
+  "license": "MIT",
+  "scripts": {
+    "start": "electron .",
+    "test": "node --test test/*.test.mjs"
+  },
+  "devDependencies": {
+    "electron": "45.8.2"
+  },
+  "dependencies": {
+    "rosu-pp-js": "4.0.1"
+  }
+}

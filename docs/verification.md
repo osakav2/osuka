@@ -1,0 +1,3 @@
+# Beta verification
+
+42/42 automated tests passed on Windows using the pinned dependencies. Syntax checks passed for the desktop and renderer modules. Actual Electron 45.8.2 smoke passed: six screens, narrow viewport, 11 goal checkpoints, legacy import, duplicates, quota warning, malformed inputs, synthetic local history and offline WASM calculation. Old token and sync routes returned HTTP 403. No real player data was included. This is limited beta evidence, not broad independent-player, lazer or formal security certification. The GitHub updater is pinned to osakav2/osuka; the exact public release and update action must be verified after publishing.
